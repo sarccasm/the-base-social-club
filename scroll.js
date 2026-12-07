@@ -2,6 +2,7 @@ const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 
 if ('IntersectionObserver' in window && !motionPreference.matches) {
   const revealGroups = [
+    '.intro-inner > *',
     '.section-heading',
     '.experience',
     '.story > .section > .eyebrow, .story > .section > h2',
